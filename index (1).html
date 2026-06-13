@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Meu Perfil</h1>
+    <div class="bloco">
+    <div class="meu-retangulo" id="meu-retangulo"></div>
+    <h2 id="nome1">Breno Leonardo Reis Lima</h2>
+    <br>
+    <h2 id="nome2">Lucca Ramos de Oliveira Mendonça</h2>
+    <p id="desc">Somos programadores, estudantes da UJ, fazemos musculação, e estamos aprendendo a programar em JavaScript!</p>
+    <label for="botao"></label>
+    <button type="button" onclick="editarP()">Editar</button>
+    </div> 
+    <script>
+      function editarP(){
+     let novoNome1 = prompt("Digite o novo nome:");
+     let novoNome2 = prompt("Digite o outro nome:");
+     let novoDesc = prompt("Digite a nova descrição:");
+     let novaCor = prompt("Digite a nova cor: ");
+
+            if (novoNome1 !== null && novoNome1 !== "") {
+                document.getElementById("nome1").innerText = novoNome1;
+            }
+            if (novoNome2 !== null && novoNome2 !== ""){
+                document.getElementById("nome2").innerText = novoNome2;
+            }
+            if (novoDesc !== null && novoDesc !== ""){
+                document.getElementById("desc").innerText = novoDesc;
+            }
+            if (novaCor !== null && novaCor !== ""){
+                document.getElementById("meu-retangulo").style.backgroundColor = novaCor;
+            }
+        }
+    </script>
+</body>
+</html>
